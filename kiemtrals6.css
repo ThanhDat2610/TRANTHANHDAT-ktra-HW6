@@ -1,0 +1,40 @@
+* {
+  background-color: #fff7ed;
+  font-family: cursive;
+  line-height: 40px;
+}
+h1,
+h2,
+a {
+  color: #78350f;
+}
+a {
+  text-decoration: none;
+  background-color: #fed7aa;
+}
+h1 {
+  background-color: #fde68a;
+  text-align: center;
+}
+#navbar {
+  text-align: center;
+  background-color: #fed7aa;
+}
+#img {
+  margin: center;
+}
+
+footer {
+  text-align: center;
+  background-color: #78350f;
+}
+#footer-text {
+  background-color: #78350f;
+  color: aliceblue;
+}
+.white{
+    background-color: aliceblue !important;
+}
+ol:hover{
+    
+}
